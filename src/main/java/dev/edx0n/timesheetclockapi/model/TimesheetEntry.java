@@ -1,0 +1,1 @@
+package dev.edx0n.timesheetclockapi.model; import java.time.LocalDateTime; public record TimesheetEntry(String id, String workerId, String projectId, LocalDateTime clockIn, LocalDateTime clockOut) {}

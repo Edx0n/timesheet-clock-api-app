@@ -1,0 +1,1 @@
+package dev.edx0n.timesheetclockapi.dto; import jakarta.validation.constraints.NotBlank; import jakarta.validation.constraints.NotNull; import java.time.LocalDateTime; public record EntryRequest(@NotBlank String workerId, @NotBlank String projectId, @NotNull LocalDateTime clockIn, LocalDateTime clockOut) {}
